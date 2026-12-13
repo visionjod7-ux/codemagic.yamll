@@ -1,5 +1,9 @@
 
-      - name: Compile iOS application
+workflows:
+  ios-workflow:
+    name: Compile iOS application
+    scripts:
+      - name: Build iOS
         script: |
           cd extracted/softinsta_check
           xcodebuild \
@@ -7,7 +11,8 @@
             -scheme App \
             -configuration Release \
             -sdk iphoneos \
-            -derivedDataPath build/ios/DerivedData \
+            -derivedDataPath build/ios \
             CODE_SIGNING_ALLOWED=NO \
             IPHONEOS_DEPLOYMENT_TARGET=15.0 \
             build
+
