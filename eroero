@@ -1,0 +1,2 @@
+      - name: Install Capacitor iOS
+        run: npm install @capacitor/ios@^6.2.0
